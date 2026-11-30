@@ -1,0 +1,6 @@
+{
+  "name": "Le Craquelin Landing Page",
+  "description": "Premium landing page for artisanal choux pastry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
